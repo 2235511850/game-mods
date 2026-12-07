@@ -1,0 +1,7 @@
+{
+  "name": "ZQ Ammo Bridge",
+  "version": "1.0.0",
+  "author": "yire",
+  "description": "让压弹助手（AmmoHelperExp）认穿在身上的装备：服装口袋、背包、武器位里的容器都算进压弹范围。只往它的容器列表里追加，不改判定、不改写回。",
+  "enabled": true
+}

@@ -9,6 +9,7 @@
 | 影之刃零（Phantom Blade Zero） | [伤害飘字自定义](PBZ_DamageNumbers_Custom/) | v0.7.2 | 可用，实机验证通过 |
 | 赛博朋克 2077（Cyberpunk 2077） | [游戏变速](CP77_GameSpeedControl/) | v1.1.0 | 可用，实机验证通过 |
 | ZED ZONE（末日房车） | [主题柜取材桥 RV Craft Bridge](RvCraftBridge/) | v1.5.0 | 可用，实机验证通过（仅单机） |
+| ZED ZONE（末日房车） | [压弹装备槽桥 ZQ Ammo Bridge](ZQAmmoBridge/) | v1.0.0 | 待实机验证 |
 
 ## 结构约定
 
