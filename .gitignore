@@ -23,6 +23,12 @@ CP77_GameSpeedControl/**/debug.log
 # ============ 工具目录 ============
 .workbuddy/
 
+# ============ .NET / C# 编译产物 ============
+# DLL 由 dotnet build 直接输出到游戏 Mods 目录，不在仓库里生成
+obj/
+bin/
+*.user
+
 # ============ Python ============
 __pycache__/
 *.pyc

@@ -1,0 +1,7 @@
+{
+  "name": "RV Craft Bridge",
+  "version": "1.5.0",
+  "author": "yire",
+  "description": "让末日房车主题柜（20x100 专属储物）参与原版取材：制作、建造、修理走容器列表注入；枪械改装走候选部件追加，并在 ItemAttr_RangedWeapon.ChangeGunPart 处扣除柜内原件，杜绝零件复制。",
+  "enabled": true
+}
